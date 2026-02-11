@@ -3,6 +3,8 @@ from api.routes import initialize_routes
 import os
 from dotenv import load_dotenv
 
+import utils.transport
+import utils.session
 # Load environment variables from .env file
 
 # Initialize Flask app
